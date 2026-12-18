@@ -743,6 +743,13 @@ section[id],footer[id],.scr[id]{scroll-margin-top:0}
 .corner a.c-yon{right:20px;background:#141414;color:#fff;gap:9px;box-shadow:0 12px 26px -14px rgba(0,0,0,.6)}
 .corner a.c-yon:hover{transform:translateY(-2px);background:#000;color:#fff}
 .yn-ch{flex:none}
+.corner a.c-yon:before,.tb-yn:before{content:"";position:absolute;inset:-4px;border-radius:999px;border:2px solid rgba(200,16,46,.55);animation:kmPulse 2.6s 2.2s ease-out infinite;pointer-events:none}
+.tb-yn{position:relative;display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 16px 0 13px;border-radius:999px;background:#141414;color:#fff;text-decoration:none;font:700 13px Inter,sans-serif;box-shadow:0 8px 18px -10px rgba(0,0,0,.6)}
+.tb-yn.on{box-shadow:0 0 0 2px #C8102E}
+@media (max-width:1100px){.tb-yn span{display:none}.tb-yn{width:38px;padding:0;justify-content:center}}
+.tb-yn-m{color:#8E0B21!important}
+@media (max-width:820px){.tb-nav a.on.tb-yn-m{color:#fff!important}}
+@media (prefers-reduced-motion:reduce){.corner a.c-yon:before,.tb-yn:before{animation:none;opacity:0}}
 @media (max-width:999px){.corner a.c-yon{top:66px;right:20px;min-height:34px;padding:0 14px;font-size:12px;gap:7px}.yn-ch{width:16px;height:16px}}
 @media (min-width:1000px){.corner a.c-right{position:absolute;top:auto;bottom:calc(var(--bandH,110px) + 16px);right:24px}}
 .yn{background:#F2F3F5;border-top:1px solid #DCDEE1}
@@ -799,8 +806,8 @@ requestAnimationFrame(tick);
 
 <header class="tb" id="tb" aria-label="Site menüsü">
 <a class="tb-logo" href="#ust" aria-label="Hop Yapım · başa dön"><svg xmlns="http://www.w3.org/2000/svg" viewBox="30 20 1300 1270" aria-hidden="true"><defs><linearGradient id="og2" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(0)"><stop offset="0" stop-color="#FF7A1A"/><stop offset="1" stop-color="#C2410C"/></linearGradient></defs><g fill="none" stroke="#141414" stroke-width="88" stroke-linejoin="miter"><path d="M440 70 L120 126 V1003 H955 V430"/><path d="M120 615 C120 432 372 432 372 615 V815"/><circle cx="660" cy="625" r="150"/><circle cx="1112" cy="625" r="150"/></g><circle class="pdot" cx="1112" cy="625" r="108" fill="url(#og2)"/><rect x="76" y="1080" width="924" height="190" rx="22" fill="url(#og2)"/><text x="538" y="1222" text-anchor="middle" font-family="Jost, Poppins, sans-serif" font-weight="600" font-size="176" fill="#FFFFFF" letter-spacing="2">yapım</text></svg></a>
-<nav class="tb-nav"><a href="#sinema" data-s="sinema">Sinema</a><a href="#diziler" data-s="diziler">Dizi</a><a href="#microdrama" data-s="microdrama">Microdrama</a><a href="#muzikal" data-s="muzikal">Müzikal</a><a href="#tiyatro" data-s="tiyatro">Tiyatro</a><a href="#faaliyetler" data-s="faaliyetler">Eğitim</a><a class="tb-m tb-km-m" href="#sahne" data-s="sahne">Kültür Merkezi</a><a class="tb-m" href="#lmf" data-s="lmf">LMF</a><a class="tb-m tb-il-m" href="#iletisim" data-s="iletisim">İletişim</a></nav>
-<div class="tb-r"><a class="tb-km" href="#sahne" data-s="sahne"><img src="img/ana-salon-k.jpg" alt=""><span>Kültür Merkezimiz</span></a><a class="tb-lmf" href="#lmf" data-s="lmf" aria-label="LMF · Let's Make a Film"><img src="img/lmf-logo.png" alt="LMF"></a><a class="tb-il" href="#iletisim" data-s="iletisim">İletişim</a></div>
+<nav class="tb-nav"><a href="#sinema" data-s="sinema">Sinema</a><a href="#diziler" data-s="diziler">Dizi</a><a href="#microdrama" data-s="microdrama">Microdrama</a><a href="#muzikal" data-s="muzikal">Müzikal</a><a href="#tiyatro" data-s="tiyatro">Tiyatro</a><a href="#faaliyetler" data-s="faaliyetler">Eğitim</a><a class="tb-m tb-yn-m" href="#yonetmenler" data-s="yonetmenler">Yönetmenler</a><a class="tb-m tb-km-m" href="#sahne" data-s="sahne">Kültür Merkezi</a><a class="tb-m" href="#lmf" data-s="lmf">LMF</a><a class="tb-m tb-il-m" href="#iletisim" data-s="iletisim">İletişim</a></nav>
+<div class="tb-r"><a class="tb-km" href="#sahne" data-s="sahne"><img src="img/ana-salon-k.jpg" alt=""><span>Kültür Merkezimiz</span></a><a class="tb-yn" href="#yonetmenler" data-s="yonetmenler"><svg class="yn-ch" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="5" fill="currentColor"/><path d="M5 8v5M19 8v5M3.5 13h17M6 13l12 8M18 13 6 21"/></svg><span>Yönetmenlerimiz</span></a><a class="tb-lmf" href="#lmf" data-s="lmf" aria-label="LMF · Let's Make a Film"><img src="img/lmf-logo.png" alt="LMF"></a><a class="tb-il" href="#iletisim" data-s="iletisim">İletişim</a></div>
 </header>
 <section id="ust" class="hub" aria-label="Hop Yapım">
 <nav class="corner" aria-label="Kısa yollar"><a class="c-left km-btn" href="#sahne"><span class="km-th" aria-hidden="true"><img src="img/ana-salon-k.jpg" alt=""></span><span class="km-tx"><b>Kültür Merkezimiz</b><small>Hop Sahne · 3 salon · 690 koltuk</small></span><svg class="km-ar" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a><a class="c-yon" href="#yonetmenler"><svg class="yn-ch" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="5" fill="currentColor"/><path d="M5 8v5M19 8v5M3.5 13h17M6 13l12 8M18 13 6 21"/></svg>Yönetmenlerimiz</a><a class="c-right" href="#iletisim">İletişim</a></nav>
@@ -1127,7 +1134,7 @@ f.addEventListener('submit',function(e){e.preventDefault();var msg='';
 <script>
 (function(){var h=document.documentElement,hub=document.getElementById('ust');if(!hub||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(e){h.classList.toggle('tb-on',!e[0].isIntersecting)},{threshold:0,rootMargin:'-70px 0px 0px 0px'}).observe(hub);
-var links=[].slice.call(document.querySelectorAll('.tb [data-s]')),ids=['sinema','diziler','microdrama','muzikal','tiyatro','faaliyetler','sahne','lmf','iletisim'];
+var links=[].slice.call(document.querySelectorAll('.tb [data-s]')),ids=['sinema','diziler','microdrama','muzikal','tiyatro','faaliyetler','yonetmenler','sahne','lmf','iletisim'];
 var vis={};var io=new IntersectionObserver(function(es){es.forEach(function(x){vis[x.target.id]=x.isIntersecting?x.intersectionRatio:0});
 var best=null,bv=0;ids.forEach(function(i){if((vis[i]||0)>bv){bv=vis[i];best=i}});
 links.forEach(function(a){var on=a.dataset.s===best;a.classList.toggle('on',on);if(on&&a.parentNode.classList.contains('tb-nav')&&a.parentNode.scrollWidth>a.parentNode.clientWidth){a.parentNode.scrollTo({left:a.offsetLeft-60,behavior:'smooth'})}})},{threshold:[0,.15,.3,.5,.7,.9]});
